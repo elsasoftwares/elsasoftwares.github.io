@@ -1,0 +1,3782 @@
+[
+  {
+    "id": 1,
+    "category": "Interface & navigation",
+    "name": "Responsive mega menu",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 2,
+    "category": "Interface & navigation",
+    "name": "Collapsible sidebar",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 3,
+    "category": "Interface & navigation",
+    "name": "Breadcrumb navigation",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 4,
+    "category": "Interface & navigation",
+    "name": "Command palette",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 5,
+    "category": "Interface & navigation",
+    "name": "Quick action launcher",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 6,
+    "category": "Interface & navigation",
+    "name": "Customizable dashboard",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 7,
+    "category": "Interface & navigation",
+    "name": "Drag-and-drop widgets",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 8,
+    "category": "Interface & navigation",
+    "name": "Dashboard layout presets",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 9,
+    "category": "Interface & navigation",
+    "name": "Compact density mode",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 10,
+    "category": "Interface & navigation",
+    "name": "High-contrast theme",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 11,
+    "category": "Interface & navigation",
+    "name": "Light theme",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 12,
+    "category": "Interface & navigation",
+    "name": "Dark theme",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 13,
+    "category": "Interface & navigation",
+    "name": "System theme sync",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 14,
+    "category": "Interface & navigation",
+    "name": "Accent colour picker",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 15,
+    "category": "Interface & navigation",
+    "name": "Font-size controls",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 16,
+    "category": "Interface & navigation",
+    "name": "Reduced-motion mode",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 17,
+    "category": "Interface & navigation",
+    "name": "Keyboard shortcut map",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 18,
+    "category": "Interface & navigation",
+    "name": "Contextual help tips",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 19,
+    "category": "Interface & navigation",
+    "name": "Recently viewed pages",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 20,
+    "category": "Interface & navigation",
+    "name": "Pinned navigation items",
+    "status": "Planned",
+    "area": "Interface"
+  },
+  {
+    "id": 21,
+    "category": "Discovery & search",
+    "name": "Global application search",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 22,
+    "category": "Discovery & search",
+    "name": "Search suggestions",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 23,
+    "category": "Discovery & search",
+    "name": "Typo-tolerant search",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 24,
+    "category": "Discovery & search",
+    "name": "Search history",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 25,
+    "category": "Discovery & search",
+    "name": "Saved searches",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 26,
+    "category": "Discovery & search",
+    "name": "Advanced search builder",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 27,
+    "category": "Discovery & search",
+    "name": "Category filters",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 28,
+    "category": "Discovery & search",
+    "name": "Platform filters",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 29,
+    "category": "Discovery & search",
+    "name": "License filters",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 30,
+    "category": "Discovery & search",
+    "name": "Price filters",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 31,
+    "category": "Discovery & search",
+    "name": "Architecture filters",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 32,
+    "category": "Discovery & search",
+    "name": "Language filters",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 33,
+    "category": "Discovery & search",
+    "name": "Version filters",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 34,
+    "category": "Discovery & search",
+    "name": "Verified publisher filter",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 35,
+    "category": "Discovery & search",
+    "name": "Sort by popularity",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 36,
+    "category": "Discovery & search",
+    "name": "Sort by rating",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 37,
+    "category": "Discovery & search",
+    "name": "Sort by release date",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 38,
+    "category": "Discovery & search",
+    "name": "Sort by update date",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 39,
+    "category": "Discovery & search",
+    "name": "Trending discovery feed",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 40,
+    "category": "Discovery & search",
+    "name": "Personalized discovery feed",
+    "status": "Planned",
+    "area": "Discovery"
+  },
+  {
+    "id": 41,
+    "category": "Application catalogue",
+    "name": "Application detail pages",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 42,
+    "category": "Application catalogue",
+    "name": "Rich application descriptions",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 43,
+    "category": "Application catalogue",
+    "name": "Screenshot galleries",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 44,
+    "category": "Application catalogue",
+    "name": "Video previews",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 45,
+    "category": "Application catalogue",
+    "name": "Publisher profiles",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 46,
+    "category": "Application catalogue",
+    "name": "Official website links",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 47,
+    "category": "Application catalogue",
+    "name": "Supported OS badges",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 48,
+    "category": "Application catalogue",
+    "name": "System requirements",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 49,
+    "category": "Application catalogue",
+    "name": "File size display",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 50,
+    "category": "Application catalogue",
+    "name": "Release channel labels",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 51,
+    "category": "Application catalogue",
+    "name": "License information",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 52,
+    "category": "Application catalogue",
+    "name": "Age rating labels",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 53,
+    "category": "Application catalogue",
+    "name": "Accessibility metadata",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 54,
+    "category": "Application catalogue",
+    "name": "Changelog timeline",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 55,
+    "category": "Application catalogue",
+    "name": "Related applications",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 56,
+    "category": "Application catalogue",
+    "name": "Alternative applications",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 57,
+    "category": "Application catalogue",
+    "name": "Similar app recommendations",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 58,
+    "category": "Application catalogue",
+    "name": "Verified publisher badges",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 59,
+    "category": "Application catalogue",
+    "name": "Featured collections",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 60,
+    "category": "Application catalogue",
+    "name": "Editorial picks",
+    "status": "Planned",
+    "area": "Application catalogue"
+  },
+  {
+    "id": 61,
+    "category": "Accounts & identity",
+    "name": "Email registration",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 62,
+    "category": "Accounts & identity",
+    "name": "Secure login",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 63,
+    "category": "Accounts & identity",
+    "name": "Logout all sessions",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 64,
+    "category": "Accounts & identity",
+    "name": "Email verification",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 65,
+    "category": "Accounts & identity",
+    "name": "Password reset",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 66,
+    "category": "Accounts & identity",
+    "name": "Password change",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 67,
+    "category": "Accounts & identity",
+    "name": "Profile avatar",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 68,
+    "category": "Accounts & identity",
+    "name": "Display name editor",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 69,
+    "category": "Accounts & identity",
+    "name": "Profile biography",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 70,
+    "category": "Accounts & identity",
+    "name": "Account preferences",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 71,
+    "category": "Accounts & identity",
+    "name": "Account deletion request",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 72,
+    "category": "Accounts & identity",
+    "name": "Session history",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 73,
+    "category": "Accounts & identity",
+    "name": "Trusted device list",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 74,
+    "category": "Accounts & identity",
+    "name": "Login notifications",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 75,
+    "category": "Accounts & identity",
+    "name": "Two-factor authentication",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 76,
+    "category": "Accounts & identity",
+    "name": "Passkey authentication",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 77,
+    "category": "Accounts & identity",
+    "name": "Recovery codes",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 78,
+    "category": "Accounts & identity",
+    "name": "Connected identity providers",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 79,
+    "category": "Accounts & identity",
+    "name": "Account export",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 80,
+    "category": "Accounts & identity",
+    "name": "Privacy settings",
+    "status": "Planned",
+    "area": "Accounts"
+  },
+  {
+    "id": 81,
+    "category": "Personal library",
+    "name": "Favourite applications",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 82,
+    "category": "Personal library",
+    "name": "Custom collections",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 83,
+    "category": "Personal library",
+    "name": "Collection descriptions",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 84,
+    "category": "Personal library",
+    "name": "Private collections",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 85,
+    "category": "Personal library",
+    "name": "Public collections",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 86,
+    "category": "Personal library",
+    "name": "Recently viewed list",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 87,
+    "category": "Personal library",
+    "name": "Recently downloaded list",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 88,
+    "category": "Personal library",
+    "name": "Followed publishers",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 89,
+    "category": "Personal library",
+    "name": "Saved release channels",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 90,
+    "category": "Personal library",
+    "name": "Watchlist updates",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 91,
+    "category": "Personal library",
+    "name": "Installed-app tracker",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 92,
+    "category": "Personal library",
+    "name": "Manual installed status",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 93,
+    "category": "Personal library",
+    "name": "Library notes",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 94,
+    "category": "Personal library",
+    "name": "Library tags",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 95,
+    "category": "Personal library",
+    "name": "Library sorting",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 96,
+    "category": "Personal library",
+    "name": "Library filtering",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 97,
+    "category": "Personal library",
+    "name": "Bulk library actions",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 98,
+    "category": "Personal library",
+    "name": "Collection sharing",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 99,
+    "category": "Personal library",
+    "name": "Collection duplication",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 100,
+    "category": "Personal library",
+    "name": "Library export",
+    "status": "Planned",
+    "area": "Personal library"
+  },
+  {
+    "id": 101,
+    "category": "Download experience",
+    "name": "Download mirror selection",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 102,
+    "category": "Download experience",
+    "name": "Resumable downloads",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 103,
+    "category": "Download experience",
+    "name": "Download queue",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 104,
+    "category": "Download experience",
+    "name": "Pause downloads",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 105,
+    "category": "Download experience",
+    "name": "Resume downloads",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 106,
+    "category": "Download experience",
+    "name": "Cancel downloads",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 107,
+    "category": "Download experience",
+    "name": "Concurrent download limits",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 108,
+    "category": "Download experience",
+    "name": "Download speed display",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 109,
+    "category": "Download experience",
+    "name": "Estimated time remaining",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 110,
+    "category": "Download experience",
+    "name": "Download history",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 111,
+    "category": "Download experience",
+    "name": "Download retry",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 112,
+    "category": "Download experience",
+    "name": "Checksum display",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 113,
+    "category": "Download experience",
+    "name": "SHA-256 verification",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 114,
+    "category": "Download experience",
+    "name": "File signature details",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 115,
+    "category": "Download experience",
+    "name": "Download confirmation",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 116,
+    "category": "Download experience",
+    "name": "Download warnings",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 117,
+    "category": "Download experience",
+    "name": "Bandwidth preferences",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 118,
+    "category": "Download experience",
+    "name": "Metered connection mode",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 119,
+    "category": "Download experience",
+    "name": "Download scheduling",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 120,
+    "category": "Download experience",
+    "name": "Download notifications",
+    "status": "Planned",
+    "area": "Download experience"
+  },
+  {
+    "id": 121,
+    "category": "Versions & updates",
+    "name": "Version history",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 122,
+    "category": "Versions & updates",
+    "name": "Release notes",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 123,
+    "category": "Versions & updates",
+    "name": "Version comparison",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 124,
+    "category": "Versions & updates",
+    "name": "Previous version downloads",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 125,
+    "category": "Versions & updates",
+    "name": "Stable release channel",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 126,
+    "category": "Versions & updates",
+    "name": "Beta release channel",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 127,
+    "category": "Versions & updates",
+    "name": "Nightly release channel",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 128,
+    "category": "Versions & updates",
+    "name": "Update availability alerts",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 129,
+    "category": "Versions & updates",
+    "name": "Automatic update checks",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 130,
+    "category": "Versions & updates",
+    "name": "Update deferral",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 131,
+    "category": "Versions & updates",
+    "name": "Version pinning",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 132,
+    "category": "Versions & updates",
+    "name": "Rollback guidance",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 133,
+    "category": "Versions & updates",
+    "name": "Architecture-specific builds",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 134,
+    "category": "Versions & updates",
+    "name": "Platform-specific releases",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 135,
+    "category": "Versions & updates",
+    "name": "Release date display",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 136,
+    "category": "Versions & updates",
+    "name": "Minimum OS compatibility",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 137,
+    "category": "Versions & updates",
+    "name": "End-of-support notices",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 138,
+    "category": "Versions & updates",
+    "name": "Security update labels",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 139,
+    "category": "Versions & updates",
+    "name": "Update digest",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 140,
+    "category": "Versions & updates",
+    "name": "Release subscription",
+    "status": "Planned",
+    "area": "Versions"
+  },
+  {
+    "id": 141,
+    "category": "Ratings & community",
+    "name": "Star ratings",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 142,
+    "category": "Ratings & community",
+    "name": "Written reviews",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 143,
+    "category": "Ratings & community",
+    "name": "Review editing",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 144,
+    "category": "Ratings & community",
+    "name": "Review deletion",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 145,
+    "category": "Ratings & community",
+    "name": "Helpful review votes",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 146,
+    "category": "Ratings & community",
+    "name": "Review sorting",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 147,
+    "category": "Ratings & community",
+    "name": "Review filters",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 148,
+    "category": "Ratings & community",
+    "name": "Verified download reviews",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 149,
+    "category": "Ratings & community",
+    "name": "Publisher replies",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 150,
+    "category": "Ratings & community",
+    "name": "Review reporting",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 151,
+    "category": "Ratings & community",
+    "name": "Community guidelines",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 152,
+    "category": "Ratings & community",
+    "name": "User reputation",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 153,
+    "category": "Ratings & community",
+    "name": "Reviewer badges",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 154,
+    "category": "Ratings & community",
+    "name": "Review image attachments",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 155,
+    "category": "Ratings & community",
+    "name": "Review language labels",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 156,
+    "category": "Ratings & community",
+    "name": "Review translation",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 157,
+    "category": "Ratings & community",
+    "name": "Review moderation queue",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 158,
+    "category": "Ratings & community",
+    "name": "Review appeals",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 159,
+    "category": "Ratings & community",
+    "name": "Review summaries",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 160,
+    "category": "Ratings & community",
+    "name": "Review sentiment insights",
+    "status": "Planned",
+    "area": "Ratings"
+  },
+  {
+    "id": 161,
+    "category": "Developer studio",
+    "name": "Developer onboarding",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 162,
+    "category": "Developer studio",
+    "name": "Publisher verification",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 163,
+    "category": "Developer studio",
+    "name": "Developer profile",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 164,
+    "category": "Developer studio",
+    "name": "Application submission wizard",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 165,
+    "category": "Developer studio",
+    "name": "Draft submissions",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 166,
+    "category": "Developer studio",
+    "name": "Submission preview",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 167,
+    "category": "Developer studio",
+    "name": "Upload progress",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 168,
+    "category": "Developer studio",
+    "name": "Upload validation",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 169,
+    "category": "Developer studio",
+    "name": "Multiple release uploads",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 170,
+    "category": "Developer studio",
+    "name": "Release changelog editor",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 171,
+    "category": "Developer studio",
+    "name": "App metadata editor",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 172,
+    "category": "Developer studio",
+    "name": "Screenshot manager",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 173,
+    "category": "Developer studio",
+    "name": "Icon manager",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 174,
+    "category": "Developer studio",
+    "name": "Platform package manager",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 175,
+    "category": "Developer studio",
+    "name": "Submission status tracking",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 176,
+    "category": "Developer studio",
+    "name": "Review feedback inbox",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 177,
+    "category": "Developer studio",
+    "name": "Developer announcements",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 178,
+    "category": "Developer studio",
+    "name": "Team member invitations",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 179,
+    "category": "Developer studio",
+    "name": "Role-based team access",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 180,
+    "category": "Developer studio",
+    "name": "Developer activity log",
+    "status": "Planned",
+    "area": "Developer studio"
+  },
+  {
+    "id": 181,
+    "category": "App publishing workflow",
+    "name": "Automated metadata validation",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 182,
+    "category": "App publishing workflow",
+    "name": "File type validation",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 183,
+    "category": "App publishing workflow",
+    "name": "Package name validation",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 184,
+    "category": "App publishing workflow",
+    "name": "Version format validation",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 185,
+    "category": "App publishing workflow",
+    "name": "Duplicate package detection",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 186,
+    "category": "App publishing workflow",
+    "name": "Duplicate file detection",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 187,
+    "category": "App publishing workflow",
+    "name": "Required field checks",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 188,
+    "category": "App publishing workflow",
+    "name": "Image dimension checks",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 189,
+    "category": "App publishing workflow",
+    "name": "Screenshot ordering",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 190,
+    "category": "App publishing workflow",
+    "name": "Release notes requirement",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 191,
+    "category": "App publishing workflow",
+    "name": "License declaration",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 192,
+    "category": "App publishing workflow",
+    "name": "Ownership declaration",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 193,
+    "category": "App publishing workflow",
+    "name": "Privacy policy URL check",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 194,
+    "category": "App publishing workflow",
+    "name": "Publisher identity check",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 195,
+    "category": "App publishing workflow",
+    "name": "Manual review assignment",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 196,
+    "category": "App publishing workflow",
+    "name": "Review checklist",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 197,
+    "category": "App publishing workflow",
+    "name": "Approval workflow",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 198,
+    "category": "App publishing workflow",
+    "name": "Rejection reasons",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 199,
+    "category": "App publishing workflow",
+    "name": "Resubmission workflow",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 200,
+    "category": "App publishing workflow",
+    "name": "Scheduled publication",
+    "status": "Planned",
+    "area": "App publishing workflow"
+  },
+  {
+    "id": 201,
+    "category": "Moderation & trust",
+    "name": "Application report form",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 202,
+    "category": "Moderation & trust",
+    "name": "Publisher report form",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 203,
+    "category": "Moderation & trust",
+    "name": "Review report form",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 204,
+    "category": "Moderation & trust",
+    "name": "Malware report intake",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 205,
+    "category": "Moderation & trust",
+    "name": "Copyright report intake",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 206,
+    "category": "Moderation & trust",
+    "name": "Broken link reports",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 207,
+    "category": "Moderation & trust",
+    "name": "Misleading metadata reports",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 208,
+    "category": "Moderation & trust",
+    "name": "Abuse report queue",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 209,
+    "category": "Moderation & trust",
+    "name": "Moderator assignment",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 210,
+    "category": "Moderation & trust",
+    "name": "Moderator notes",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 211,
+    "category": "Moderation & trust",
+    "name": "Evidence attachments",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 212,
+    "category": "Moderation & trust",
+    "name": "Escalation workflow",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 213,
+    "category": "Moderation & trust",
+    "name": "Appeal submissions",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 214,
+    "category": "Moderation & trust",
+    "name": "Appeal review",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 215,
+    "category": "Moderation & trust",
+    "name": "Publisher warnings",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 216,
+    "category": "Moderation & trust",
+    "name": "Temporary listing suspension",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 217,
+    "category": "Moderation & trust",
+    "name": "Permanent listing removal",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 218,
+    "category": "Moderation & trust",
+    "name": "Repeat offender tracking",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 219,
+    "category": "Moderation & trust",
+    "name": "Moderation audit trail",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 220,
+    "category": "Moderation & trust",
+    "name": "Trust score signals",
+    "status": "Planned",
+    "area": "Moderation"
+  },
+  {
+    "id": 221,
+    "category": "Administration",
+    "name": "Admin overview",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 222,
+    "category": "Administration",
+    "name": "User management",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 223,
+    "category": "Administration",
+    "name": "Role management",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 224,
+    "category": "Administration",
+    "name": "Application management",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 225,
+    "category": "Administration",
+    "name": "Category management",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 226,
+    "category": "Administration",
+    "name": "Publisher management",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 227,
+    "category": "Administration",
+    "name": "Review moderation",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 228,
+    "category": "Administration",
+    "name": "Report management",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 229,
+    "category": "Administration",
+    "name": "Featured placement manager",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 230,
+    "category": "Administration",
+    "name": "Homepage section editor",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 231,
+    "category": "Administration",
+    "name": "Banner manager",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 232,
+    "category": "Administration",
+    "name": "Announcement manager",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 233,
+    "category": "Administration",
+    "name": "Bulk approval",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 234,
+    "category": "Administration",
+    "name": "Bulk rejection",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 235,
+    "category": "Administration",
+    "name": "Bulk category changes",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 236,
+    "category": "Administration",
+    "name": "Admin action confirmations",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 237,
+    "category": "Administration",
+    "name": "Admin audit log",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 238,
+    "category": "Administration",
+    "name": "Maintenance mode",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 239,
+    "category": "Administration",
+    "name": "Site configuration",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 240,
+    "category": "Administration",
+    "name": "Admin access review",
+    "status": "Planned",
+    "area": "Administration"
+  },
+  {
+    "id": 241,
+    "category": "Analytics & reporting",
+    "name": "Download totals",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 242,
+    "category": "Analytics & reporting",
+    "name": "Daily download chart",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 243,
+    "category": "Analytics & reporting",
+    "name": "Weekly download chart",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 244,
+    "category": "Analytics & reporting",
+    "name": "Monthly download chart",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 245,
+    "category": "Analytics & reporting",
+    "name": "Application view analytics",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 246,
+    "category": "Analytics & reporting",
+    "name": "Search analytics",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 247,
+    "category": "Analytics & reporting",
+    "name": "Search no-result report",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 248,
+    "category": "Analytics & reporting",
+    "name": "Category performance",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 249,
+    "category": "Analytics & reporting",
+    "name": "Platform distribution",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 250,
+    "category": "Analytics & reporting",
+    "name": "Publisher performance",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 251,
+    "category": "Analytics & reporting",
+    "name": "Conversion funnel",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 252,
+    "category": "Analytics & reporting",
+    "name": "Download failure rate",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 253,
+    "category": "Analytics & reporting",
+    "name": "Top applications report",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 254,
+    "category": "Analytics & reporting",
+    "name": "New user report",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 255,
+    "category": "Analytics & reporting",
+    "name": "Retention report",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 256,
+    "category": "Analytics & reporting",
+    "name": "Geographic aggregates",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 257,
+    "category": "Analytics & reporting",
+    "name": "Referral source report",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 258,
+    "category": "Analytics & reporting",
+    "name": "CSV report export",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 259,
+    "category": "Analytics & reporting",
+    "name": "Date range filters",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 260,
+    "category": "Analytics & reporting",
+    "name": "Scheduled analytics email",
+    "status": "Planned",
+    "area": "Analytics"
+  },
+  {
+    "id": 261,
+    "category": "Security & privacy",
+    "name": "Password hashing",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 262,
+    "category": "Security & privacy",
+    "name": "Session cookie hardening",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 263,
+    "category": "Security & privacy",
+    "name": "CSRF protection",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 264,
+    "category": "Security & privacy",
+    "name": "Rate limiting",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 265,
+    "category": "Security & privacy",
+    "name": "Input validation",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 266,
+    "category": "Security & privacy",
+    "name": "Output encoding",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 267,
+    "category": "Security & privacy",
+    "name": "SQL injection protection",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 268,
+    "category": "Security & privacy",
+    "name": "Upload MIME validation",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 269,
+    "category": "Security & privacy",
+    "name": "Upload extension allowlist",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 270,
+    "category": "Security & privacy",
+    "name": "Upload size limits",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 271,
+    "category": "Security & privacy",
+    "name": "Path traversal protection",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 272,
+    "category": "Security & privacy",
+    "name": "Secure response headers",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 273,
+    "category": "Security & privacy",
+    "name": "Content security policy",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 274,
+    "category": "Security & privacy",
+    "name": "Admin MFA enforcement",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 275,
+    "category": "Security & privacy",
+    "name": "Login abuse detection",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 276,
+    "category": "Security & privacy",
+    "name": "Suspicious session alerts",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 277,
+    "category": "Security & privacy",
+    "name": "Secret rotation guidance",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 278,
+    "category": "Security & privacy",
+    "name": "Data retention controls",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 279,
+    "category": "Security & privacy",
+    "name": "Privacy consent records",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 280,
+    "category": "Security & privacy",
+    "name": "Security event logging",
+    "status": "Planned",
+    "area": "Security"
+  },
+  {
+    "id": 281,
+    "category": "Backend & API",
+    "name": "Versioned REST API",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 282,
+    "category": "Backend & API",
+    "name": "Consistent error responses",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 283,
+    "category": "Backend & API",
+    "name": "Request ID tracing",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 284,
+    "category": "Backend & API",
+    "name": "API pagination",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 285,
+    "category": "Backend & API",
+    "name": "API filtering",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 286,
+    "category": "Backend & API",
+    "name": "API sorting",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 287,
+    "category": "Backend & API",
+    "name": "API schema documentation",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 288,
+    "category": "Backend & API",
+    "name": "Health endpoint",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 289,
+    "category": "Backend & API",
+    "name": "Readiness endpoint",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 290,
+    "category": "Backend & API",
+    "name": "Liveness endpoint",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 291,
+    "category": "Backend & API",
+    "name": "Database migrations",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 292,
+    "category": "Backend & API",
+    "name": "Database backups",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 293,
+    "category": "Backend & API",
+    "name": "Backup restore tests",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 294,
+    "category": "Backend & API",
+    "name": "Background job queue",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 295,
+    "category": "Backend & API",
+    "name": "Job retry policy",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 296,
+    "category": "Backend & API",
+    "name": "Idempotency keys",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 297,
+    "category": "Backend & API",
+    "name": "Webhook delivery",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 298,
+    "category": "Backend & API",
+    "name": "Webhook retry",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 299,
+    "category": "Backend & API",
+    "name": "API usage metrics",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 300,
+    "category": "Backend & API",
+    "name": "Service configuration validation",
+    "status": "Planned",
+    "area": "Backend"
+  },
+  {
+    "id": 301,
+    "category": "Data & storage",
+    "name": "Relational data model",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 302,
+    "category": "Data & storage",
+    "name": "Foreign key constraints",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 303,
+    "category": "Data & storage",
+    "name": "Database indexes",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 304,
+    "category": "Data & storage",
+    "name": "Search index strategy",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 305,
+    "category": "Data & storage",
+    "name": "File metadata records",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 306,
+    "category": "Data & storage",
+    "name": "Object storage adapter",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 307,
+    "category": "Data & storage",
+    "name": "Storage quota tracking",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 308,
+    "category": "Data & storage",
+    "name": "Orphan file cleanup",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 309,
+    "category": "Data & storage",
+    "name": "File lifecycle policy",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 310,
+    "category": "Data & storage",
+    "name": "Backup snapshots",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 311,
+    "category": "Data & storage",
+    "name": "Restore verification",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 312,
+    "category": "Data & storage",
+    "name": "Data export archive",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 313,
+    "category": "Data & storage",
+    "name": "Data import validation",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 314,
+    "category": "Data & storage",
+    "name": "Duplicate record checks",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 315,
+    "category": "Data & storage",
+    "name": "Soft deletion",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 316,
+    "category": "Data & storage",
+    "name": "Data integrity checks",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 317,
+    "category": "Data & storage",
+    "name": "Audit event retention",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 318,
+    "category": "Data & storage",
+    "name": "Cache invalidation",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 319,
+    "category": "Data & storage",
+    "name": "Storage health checks",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 320,
+    "category": "Data & storage",
+    "name": "Database query monitoring",
+    "status": "Planned",
+    "area": "Data"
+  },
+  {
+    "id": 321,
+    "category": "Performance & reliability",
+    "name": "Static asset caching",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 322,
+    "category": "Performance & reliability",
+    "name": "Image lazy loading",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 323,
+    "category": "Performance & reliability",
+    "name": "Responsive image sizes",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 324,
+    "category": "Performance & reliability",
+    "name": "API response caching",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 325,
+    "category": "Performance & reliability",
+    "name": "Database query profiling",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 326,
+    "category": "Performance & reliability",
+    "name": "Pagination limits",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 327,
+    "category": "Performance & reliability",
+    "name": "Compression",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 328,
+    "category": "Performance & reliability",
+    "name": "CDN asset delivery",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 329,
+    "category": "Performance & reliability",
+    "name": "Connection pooling",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 330,
+    "category": "Performance & reliability",
+    "name": "Graceful shutdown",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 331,
+    "category": "Performance & reliability",
+    "name": "Health monitoring",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 332,
+    "category": "Performance & reliability",
+    "name": "Error monitoring",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 333,
+    "category": "Performance & reliability",
+    "name": "Uptime checks",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 334,
+    "category": "Performance & reliability",
+    "name": "Load testing suite",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 335,
+    "category": "Performance & reliability",
+    "name": "Stress testing suite",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 336,
+    "category": "Performance & reliability",
+    "name": "Performance budgets",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 337,
+    "category": "Performance & reliability",
+    "name": "Slow request alerts",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 338,
+    "category": "Performance & reliability",
+    "name": "Circuit breaker strategy",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 339,
+    "category": "Performance & reliability",
+    "name": "Dependency health checks",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 340,
+    "category": "Performance & reliability",
+    "name": "Disaster recovery plan",
+    "status": "Planned",
+    "area": "Performance"
+  },
+  {
+    "id": 341,
+    "category": "Notifications & messaging",
+    "name": "In-app notifications",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 342,
+    "category": "Notifications & messaging",
+    "name": "Unread notification count",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 343,
+    "category": "Notifications & messaging",
+    "name": "Email notifications",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 344,
+    "category": "Notifications & messaging",
+    "name": "Download completion alerts",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 345,
+    "category": "Notifications & messaging",
+    "name": "New version alerts",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 346,
+    "category": "Notifications & messaging",
+    "name": "Review reply alerts",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 347,
+    "category": "Notifications & messaging",
+    "name": "Developer review alerts",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 348,
+    "category": "Notifications & messaging",
+    "name": "Moderation alerts",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 349,
+    "category": "Notifications & messaging",
+    "name": "Security alerts",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 350,
+    "category": "Notifications & messaging",
+    "name": "Announcement feed",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 351,
+    "category": "Notifications & messaging",
+    "name": "Notification preferences",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 352,
+    "category": "Notifications & messaging",
+    "name": "Notification digest",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 353,
+    "category": "Notifications & messaging",
+    "name": "Quiet hours",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 354,
+    "category": "Notifications & messaging",
+    "name": "Notification history",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 355,
+    "category": "Notifications & messaging",
+    "name": "Mark as read",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 356,
+    "category": "Notifications & messaging",
+    "name": "Mark all as read",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 357,
+    "category": "Notifications & messaging",
+    "name": "Notification categories",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 358,
+    "category": "Notifications & messaging",
+    "name": "Template management",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 359,
+    "category": "Notifications & messaging",
+    "name": "Delivery status tracking",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 360,
+    "category": "Notifications & messaging",
+    "name": "Failed message retry",
+    "status": "Planned",
+    "area": "Notifications"
+  },
+  {
+    "id": 361,
+    "category": "Localization & accessibility",
+    "name": "Multi-language interface",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 362,
+    "category": "Localization & accessibility",
+    "name": "Locale-aware dates",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 363,
+    "category": "Localization & accessibility",
+    "name": "Locale-aware numbers",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 364,
+    "category": "Localization & accessibility",
+    "name": "Translated categories",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 365,
+    "category": "Localization & accessibility",
+    "name": "Translated app metadata",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 366,
+    "category": "Localization & accessibility",
+    "name": "Right-to-left layout",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 367,
+    "category": "Localization & accessibility",
+    "name": "Accessible form labels",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 368,
+    "category": "Localization & accessibility",
+    "name": "Screen reader landmarks",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 369,
+    "category": "Localization & accessibility",
+    "name": "Keyboard-only navigation",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 370,
+    "category": "Localization & accessibility",
+    "name": "Visible focus indicators",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 371,
+    "category": "Localization & accessibility",
+    "name": "Colour contrast checks",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 372,
+    "category": "Localization & accessibility",
+    "name": "Alt text validation",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 373,
+    "category": "Localization & accessibility",
+    "name": "Captions for video previews",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 374,
+    "category": "Localization & accessibility",
+    "name": "Accessible error messages",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 375,
+    "category": "Localization & accessibility",
+    "name": "Accessible dialogs",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 376,
+    "category": "Localization & accessibility",
+    "name": "Skip navigation links",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 377,
+    "category": "Localization & accessibility",
+    "name": "Semantic heading structure",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 378,
+    "category": "Localization & accessibility",
+    "name": "Language selector",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 379,
+    "category": "Localization & accessibility",
+    "name": "Translation contribution flow",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 380,
+    "category": "Localization & accessibility",
+    "name": "Locale fallback handling",
+    "status": "Planned",
+    "area": "Localization"
+  },
+  {
+    "id": 381,
+    "category": "Monetization & plans",
+    "name": "Free membership tier",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 382,
+    "category": "Monetization & plans",
+    "name": "Premium membership tier",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 383,
+    "category": "Monetization & plans",
+    "name": "Premium feature entitlements",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 384,
+    "category": "Monetization & plans",
+    "name": "Subscription checkout adapter",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 385,
+    "category": "Monetization & plans",
+    "name": "Subscription status page",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 386,
+    "category": "Monetization & plans",
+    "name": "Billing history",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 387,
+    "category": "Monetization & plans",
+    "name": "Invoice downloads",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 388,
+    "category": "Monetization & plans",
+    "name": "Plan comparison page",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 389,
+    "category": "Monetization & plans",
+    "name": "Trial eligibility",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 390,
+    "category": "Monetization & plans",
+    "name": "Subscription cancellation",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 391,
+    "category": "Monetization & plans",
+    "name": "Renewal reminders",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 392,
+    "category": "Monetization & plans",
+    "name": "Coupon codes",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 393,
+    "category": "Monetization & plans",
+    "name": "Promotional campaigns",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 394,
+    "category": "Monetization & plans",
+    "name": "Sponsored listing labels",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 395,
+    "category": "Monetization & plans",
+    "name": "Featured placement billing",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 396,
+    "category": "Monetization & plans",
+    "name": "Publisher plan management",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 397,
+    "category": "Monetization & plans",
+    "name": "Refund request workflow",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 398,
+    "category": "Monetization & plans",
+    "name": "Payment provider integration",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 399,
+    "category": "Monetization & plans",
+    "name": "Tax configuration",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 400,
+    "category": "Monetization & plans",
+    "name": "Revenue reporting",
+    "status": "Planned",
+    "area": "Monetization"
+  },
+  {
+    "id": 401,
+    "category": "Integrations & ecosystem",
+    "name": "Object storage integration",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 402,
+    "category": "Integrations & ecosystem",
+    "name": "CDN integration",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 403,
+    "category": "Integrations & ecosystem",
+    "name": "Email provider integration",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 404,
+    "category": "Integrations & ecosystem",
+    "name": "Payment gateway adapter",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 405,
+    "category": "Integrations & ecosystem",
+    "name": "OAuth provider integration",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 406,
+    "category": "Integrations & ecosystem",
+    "name": "Single sign-on adapter",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 407,
+    "category": "Integrations & ecosystem",
+    "name": "Virus scanning adapter",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 408,
+    "category": "Integrations & ecosystem",
+    "name": "Threat intelligence feed",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 409,
+    "category": "Integrations & ecosystem",
+    "name": "Analytics provider adapter",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 410,
+    "category": "Integrations & ecosystem",
+    "name": "Error tracking integration",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 411,
+    "category": "Integrations & ecosystem",
+    "name": "Webhook integrations",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 412,
+    "category": "Integrations & ecosystem",
+    "name": "Developer API keys",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 413,
+    "category": "Integrations & ecosystem",
+    "name": "API key rotation",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 414,
+    "category": "Integrations & ecosystem",
+    "name": "Git repository links",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 415,
+    "category": "Integrations & ecosystem",
+    "name": "Release automation hooks",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 416,
+    "category": "Integrations & ecosystem",
+    "name": "Chat support integration",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 417,
+    "category": "Integrations & ecosystem",
+    "name": "Status page integration",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 418,
+    "category": "Integrations & ecosystem",
+    "name": "Translation platform integration",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 419,
+    "category": "Integrations & ecosystem",
+    "name": "Backup storage integration",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 420,
+    "category": "Integrations & ecosystem",
+    "name": "Identity provider mapping",
+    "status": "Planned",
+    "area": "Integrations"
+  },
+  {
+    "id": 421,
+    "category": "Mobile & device experience",
+    "name": "Mobile-first layout",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 422,
+    "category": "Mobile & device experience",
+    "name": "Installable PWA shell",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 423,
+    "category": "Mobile & device experience",
+    "name": "Offline app catalogue cache",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 424,
+    "category": "Mobile & device experience",
+    "name": "Mobile download handoff",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 425,
+    "category": "Mobile & device experience",
+    "name": "QR download links",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 426,
+    "category": "Mobile & device experience",
+    "name": "Device platform detection",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 427,
+    "category": "Mobile & device experience",
+    "name": "Tablet layout",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 428,
+    "category": "Mobile & device experience",
+    "name": "Touch-friendly controls",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 429,
+    "category": "Mobile & device experience",
+    "name": "Safe-area support",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 430,
+    "category": "Mobile & device experience",
+    "name": "Mobile navigation drawer",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 431,
+    "category": "Mobile & device experience",
+    "name": "Share application link",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 432,
+    "category": "Mobile & device experience",
+    "name": "Copy application link",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 433,
+    "category": "Mobile & device experience",
+    "name": "Deep links",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 434,
+    "category": "Mobile & device experience",
+    "name": "Mobile notification support",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 435,
+    "category": "Mobile & device experience",
+    "name": "Low-bandwidth mode",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 436,
+    "category": "Mobile & device experience",
+    "name": "Data saver images",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 437,
+    "category": "Mobile & device experience",
+    "name": "Responsive upload flow",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 438,
+    "category": "Mobile & device experience",
+    "name": "Camera screenshot upload",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 439,
+    "category": "Mobile & device experience",
+    "name": "Mobile account settings",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 440,
+    "category": "Mobile & device experience",
+    "name": "Device session management",
+    "status": "Planned",
+    "area": "Mobile"
+  },
+  {
+    "id": 441,
+    "category": "Support & documentation",
+    "name": "Help centre",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 442,
+    "category": "Support & documentation",
+    "name": "Getting started guide",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 443,
+    "category": "Support & documentation",
+    "name": "Download troubleshooting",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 444,
+    "category": "Support & documentation",
+    "name": "Account troubleshooting",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 445,
+    "category": "Support & documentation",
+    "name": "Developer documentation",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 446,
+    "category": "Support & documentation",
+    "name": "API reference",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 447,
+    "category": "Support & documentation",
+    "name": "FAQ manager",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 448,
+    "category": "Support & documentation",
+    "name": "Support ticket form",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 449,
+    "category": "Support & documentation",
+    "name": "Ticket status tracking",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 450,
+    "category": "Support & documentation",
+    "name": "Ticket assignment",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 451,
+    "category": "Support & documentation",
+    "name": "Support response templates",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 452,
+    "category": "Support & documentation",
+    "name": "Knowledge base search",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 453,
+    "category": "Support & documentation",
+    "name": "System status page",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 454,
+    "category": "Support & documentation",
+    "name": "Incident history",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 455,
+    "category": "Support & documentation",
+    "name": "Maintenance notices",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 456,
+    "category": "Support & documentation",
+    "name": "Contact channels",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 457,
+    "category": "Support & documentation",
+    "name": "Feedback portal",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 458,
+    "category": "Support & documentation",
+    "name": "Feature request voting",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 459,
+    "category": "Support & documentation",
+    "name": "Bug report intake",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 460,
+    "category": "Support & documentation",
+    "name": "Support satisfaction survey",
+    "status": "Planned",
+    "area": "Support"
+  },
+  {
+    "id": 461,
+    "category": "Compliance & governance",
+    "name": "Terms acceptance records",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 462,
+    "category": "Compliance & governance",
+    "name": "Privacy policy versioning",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 463,
+    "category": "Compliance & governance",
+    "name": "Cookie preference centre",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 464,
+    "category": "Compliance & governance",
+    "name": "Data access request",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 465,
+    "category": "Compliance & governance",
+    "name": "Data correction request",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 466,
+    "category": "Compliance & governance",
+    "name": "Data deletion request",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 467,
+    "category": "Compliance & governance",
+    "name": "Data portability export",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 468,
+    "category": "Compliance & governance",
+    "name": "Copyright takedown workflow",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 469,
+    "category": "Compliance & governance",
+    "name": "Counter-notice workflow",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 470,
+    "category": "Compliance & governance",
+    "name": "Publisher terms acceptance",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 471,
+    "category": "Compliance & governance",
+    "name": "Age-appropriate content rules",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 472,
+    "category": "Compliance & governance",
+    "name": "Regional content controls",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 473,
+    "category": "Compliance & governance",
+    "name": "Records retention schedule",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 474,
+    "category": "Compliance & governance",
+    "name": "Legal hold support",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 475,
+    "category": "Compliance & governance",
+    "name": "Consent history",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 476,
+    "category": "Compliance & governance",
+    "name": "Policy change notifications",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 477,
+    "category": "Compliance & governance",
+    "name": "Compliance evidence log",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 478,
+    "category": "Compliance & governance",
+    "name": "Accessibility statement",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 479,
+    "category": "Compliance & governance",
+    "name": "Security disclosure policy",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 480,
+    "category": "Compliance & governance",
+    "name": "Governance review checklist",
+    "status": "Planned",
+    "area": "Compliance"
+  },
+  {
+    "id": 481,
+    "category": "DevOps & operations",
+    "name": "Environment configuration",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 482,
+    "category": "DevOps & operations",
+    "name": "Development environment profile",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 483,
+    "category": "DevOps & operations",
+    "name": "Staging environment profile",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 484,
+    "category": "DevOps & operations",
+    "name": "Production environment profile",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 485,
+    "category": "DevOps & operations",
+    "name": "CI pipeline",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 486,
+    "category": "DevOps & operations",
+    "name": "Automated test pipeline",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 487,
+    "category": "DevOps & operations",
+    "name": "Dependency vulnerability checks",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 488,
+    "category": "DevOps & operations",
+    "name": "Secret scanning",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 489,
+    "category": "DevOps & operations",
+    "name": "Container build pipeline",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 490,
+    "category": "DevOps & operations",
+    "name": "Deployment approvals",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 491,
+    "category": "DevOps & operations",
+    "name": "Blue-green deployment plan",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 492,
+    "category": "DevOps & operations",
+    "name": "Rollback deployment plan",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 493,
+    "category": "DevOps & operations",
+    "name": "Infrastructure monitoring",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 494,
+    "category": "DevOps & operations",
+    "name": "Log aggregation",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 495,
+    "category": "DevOps & operations",
+    "name": "Alert routing",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 496,
+    "category": "DevOps & operations",
+    "name": "Capacity planning",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 497,
+    "category": "DevOps & operations",
+    "name": "Database migration gate",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 498,
+    "category": "DevOps & operations",
+    "name": "Release notes automation",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 499,
+    "category": "DevOps & operations",
+    "name": "Build artifact retention",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 500,
+    "category": "DevOps & operations",
+    "name": "Operational runbooks",
+    "status": "Planned",
+    "area": "DevOps"
+  },
+  {
+    "id": 501,
+    "category": "Quality & testing",
+    "name": "Unit test suite",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 502,
+    "category": "Quality & testing",
+    "name": "API integration tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 503,
+    "category": "Quality & testing",
+    "name": "Browser end-to-end tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 504,
+    "category": "Quality & testing",
+    "name": "Accessibility tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 505,
+    "category": "Quality & testing",
+    "name": "Upload validation tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 506,
+    "category": "Quality & testing",
+    "name": "Authentication tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 507,
+    "category": "Quality & testing",
+    "name": "Authorization tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 508,
+    "category": "Quality & testing",
+    "name": "Rate limit tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 509,
+    "category": "Quality & testing",
+    "name": "Database migration tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 510,
+    "category": "Quality & testing",
+    "name": "Backup restore tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 511,
+    "category": "Quality & testing",
+    "name": "Cross-browser tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 512,
+    "category": "Quality & testing",
+    "name": "Responsive viewport tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 513,
+    "category": "Quality & testing",
+    "name": "Load test scenarios",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 514,
+    "category": "Quality & testing",
+    "name": "Security regression tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 515,
+    "category": "Quality & testing",
+    "name": "Dependency update tests",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 516,
+    "category": "Quality & testing",
+    "name": "Test coverage reporting",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 517,
+    "category": "Quality & testing",
+    "name": "Test data fixtures",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 518,
+    "category": "Quality & testing",
+    "name": "Mock service adapters",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 519,
+    "category": "Quality & testing",
+    "name": "Release acceptance checklist",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 520,
+    "category": "Quality & testing",
+    "name": "Bug triage workflow",
+    "status": "Planned",
+    "area": "Quality"
+  },
+  {
+    "id": 521,
+    "category": "AI-assisted tools",
+    "name": "Natural language app search",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 522,
+    "category": "AI-assisted tools",
+    "name": "Semantic app recommendations",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 523,
+    "category": "AI-assisted tools",
+    "name": "Similar app discovery",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 524,
+    "category": "AI-assisted tools",
+    "name": "Description quality suggestions",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 525,
+    "category": "AI-assisted tools",
+    "name": "Category suggestions",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 526,
+    "category": "AI-assisted tools",
+    "name": "Duplicate listing suggestions",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 527,
+    "category": "AI-assisted tools",
+    "name": "Review spam signals",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 528,
+    "category": "AI-assisted tools",
+    "name": "Abuse pattern signals",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 529,
+    "category": "AI-assisted tools",
+    "name": "Automated changelog summaries",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 530,
+    "category": "AI-assisted tools",
+    "name": "Support answer suggestions",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 531,
+    "category": "AI-assisted tools",
+    "name": "Developer metadata assistant",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 532,
+    "category": "AI-assisted tools",
+    "name": "Search query suggestions",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 533,
+    "category": "AI-assisted tools",
+    "name": "Personalized collection suggestions",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 534,
+    "category": "AI-assisted tools",
+    "name": "Accessibility text suggestions",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 535,
+    "category": "AI-assisted tools",
+    "name": "Translation draft suggestions",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 536,
+    "category": "AI-assisted tools",
+    "name": "Anomaly detection alerts",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 537,
+    "category": "AI-assisted tools",
+    "name": "AI moderation assistance",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 538,
+    "category": "AI-assisted tools",
+    "name": "Human review escalation",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 539,
+    "category": "AI-assisted tools",
+    "name": "AI transparency labels",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  },
+  {
+    "id": 540,
+    "category": "AI-assisted tools",
+    "name": "AI feature opt-out",
+    "status": "Planned",
+    "area": "AI-assisted tools"
+  }
+]
